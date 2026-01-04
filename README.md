@@ -1,4 +1,3 @@
-👇
 
 📦 Mini E-Commerce App (React)
 
